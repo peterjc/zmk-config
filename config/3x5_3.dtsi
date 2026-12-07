@@ -330,10 +330,10 @@
         function_layer {
             display-name = "Function";
             bindings = <LAYER_FROM36( \
-                &kp PSCRN, &kp F1, &kp F2, &kp F3, &kp F12,  &kp PG_UP,  &kp BSPC,     &kp UP,     &kp UNDERSCORE, &kp C_PLAY_PAUSE, \
-                &kp HOME,  &kp F4, &kp F5, &kp F6, &kp F11, &kp PG_DN,  &kp LEFT,     &kp DOWN,   &kp RIGHT,      &kp C_VOLUME_UP, \
-                &kp END,   &kp F7, &kp F8, &kp F9, &kp F10, &kp ESCAPE, &kp LC(LEFT), &kp RETURN, &kp LC(RIGHT),  &kp C_VOLUME_DOWN, \
-                                         &trans, &kp F10, &trans, &trans, &trans, &trans \
+                &kp PSCRN, &kp F1, &kp F2, &kp F3, &kp F12, &kp C_BRI_UP, &kp BSPC, &kp DEL,  &kp INS,  &kp C_PLAY_PAUSE, \
+                &kp HOME,  &kp F4, &kp F5, &kp F6, &kp F11, &kp C_BRI_DN, &none,    &none,    &none,    &kp C_VOLUME_UP, \
+                &kp END,   &kp F7, &kp F8, &kp F9, &kp F10, &kp ESCAPE,   &none,    &none,    &none,    &kp C_VOLUME_DOWN, \
+                                         &trans, &kp F10, &trans, &trans, &kp K_CMENU, &trans \
             )>;
         };
 
