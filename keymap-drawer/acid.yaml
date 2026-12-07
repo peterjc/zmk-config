@@ -150,20 +150,20 @@ layers:
   - F2
   - F3
   - F12
-  - ⇞
+  - BRI UP
   - ⌫
-  - ↑
-  - _
+  - ⌦
+  - INS
   - {t: ⏯, type: held}
   - ↖
   - F4
   - F5
   - F6
   - F11
-  - ⇟
-  - ←
-  - ↓
-  - →
+  - BRI DN
+  - ''
+  - ''
+  - ''
   - 'VOL
 
     UP'
@@ -173,16 +173,16 @@ layers:
   - F9
   - F10
   - ⎋
-  - ↞
-  - ⏎
-  - ↠
+  - ''
+  - ''
+  - ''
   - 'VOL
 
     DOWN'
   - F10
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - CMENU
 combos:
 - p: [0, 9]
   k: Studio Unlock
