@@ -53,6 +53,59 @@ layers:
   - {t: wW, type: medium}
   - '0'
   - RET
+  No letter U:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '7'
+  - '8'
+  - '9'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '4'
+  - '5'
+  - '6'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '1'
+  - '2'
+  - '3'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ←
+  - ↓
+  - ↑
+  - →
+  - {t: ▽, type: trans}
+  - '0'
+  - RET
   Naginata:
   - {t: ⎋, h: Small-kana}
   - {t: ⎋, h: Small-kana}
@@ -170,10 +223,10 @@ layers:
   - F2
   - F3
   - F12
-  - ⇞
+  - BRI UP
   - ⌫
-  - ↑
-  - _
+  - ⌦
+  - INS
   - {t: ⏯, type: held}
   - ⏯
   - '7'
@@ -184,10 +237,10 @@ layers:
   - F5
   - F6
   - F11
-  - ⇟
-  - ←
-  - ↓
-  - →
+  - BRI DN
+  - ''
+  - ''
+  - ''
   - ⏯
   - '4'
   - '5'
@@ -197,10 +250,10 @@ layers:
   - F8
   - F9
   - F10
-  - {t: ▽, type: trans}
-  - ↞
-  - ⏎
-  - ↠
+  - CMENU
+  - ''
+  - ''
+  - ''
   - 'VOL
 
     UP'
@@ -210,7 +263,7 @@ layers:
   - ↘
   - F10
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - CMENU
   - ←
   - ↓
   - ↑
@@ -309,6 +362,11 @@ combos:
 - p: [4, 3]
   k: {t: qQ, type: low}
   l: [HD Promethium]
+- p: [4, 2]
+  k: qu Qu
+  l: [HD Promethium]
+  a: top
+  o: 0.1
 - p: [8, 9]
   k: {t: zZ, type: low}
   l: [HD Promethium]

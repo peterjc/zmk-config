@@ -37,6 +37,43 @@ layers:
   - ⇧
   - {t: ⎵R, h: Num+Nav, type: high}
   - Num + Nav
+  No letter U:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Naginata:
   - {t: ⎋, h: Small-kana}
   - {left: き, right: ね}
@@ -121,20 +158,20 @@ layers:
   - F2
   - F3
   - F12
-  - ⇞
+  - BRI UP
   - ⌫
-  - ↑
-  - _
+  - ⌦
+  - INS
   - {t: ⏯, type: held}
   - ↖
   - F4
   - F5
   - F6
   - F11
-  - ⇟
-  - ←
-  - ↓
-  - →
+  - BRI DN
+  - ''
+  - ''
+  - ''
   - 'VOL
 
     UP'
@@ -144,9 +181,9 @@ layers:
   - F9
   - F10
   - ⎋
-  - ↞
-  - ⏎
-  - ↠
+  - ''
+  - ''
+  - ''
   - 'VOL
 
     DOWN'
@@ -154,7 +191,7 @@ layers:
   - F10
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - CMENU
   - {t: ▽, type: trans}
 combos:
 - p: [0, 9]
@@ -245,6 +282,11 @@ combos:
 - p: [3, 2]
   k: {t: qQ, type: low}
   l: [HD Promethium]
+- p: [3, 1]
+  k: qu Qu
+  l: [HD Promethium]
+  a: top
+  o: 0.1
 - p: [7, 8]
   k: {t: zZ, type: low}
   l: [HD Promethium]
